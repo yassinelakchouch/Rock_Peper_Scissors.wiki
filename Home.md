@@ -6,4 +6,4 @@
 ## Pages
 
 - [[How we work]]: issues, labels, boards, and the dev → main cycle in pairs.
-- [[Board R-04: the loading chant]]: the six frames, the sounds and the rules, as built.
+- [[Board R-04, the loading chant|Board R-04, the loading chant]]: the six frames, the sounds and the rules, as built.
